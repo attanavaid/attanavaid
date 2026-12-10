@@ -67,4 +67,4 @@ I currently work with startups as a freelancer and/or contract frontend/full-sta
 ### 📌 Featured Projects
 - [Rivals Compendium](https://www.rivals-compendium.com/) - Repo for this project is temporarily private
 - **COVID-19 County Dashboard** – Interactive data visualization dashboard
-- Check out pinned projects below or check my [portfolio](https://attanavaid.github.io/me)
+- Check out pinned projects below or check my [portfolio](https://www.attanavaid.com)
